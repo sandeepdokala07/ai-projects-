@@ -1,0 +1,16 @@
+Software Developer Intern (Q2 2026)
+
+We are looking for a Software Developer Intern to join our backend engineering team.
+
+Responsibilities:
+- Build and maintain REST APIs and event-driven backend services.
+- Write clean, tested Python and Java code.
+- Work with SQL databases and contribute to distributed systems design.
+- Collaborate using Git/GitHub in an agile team environment.
+
+Requirements:
+- Strong fundamentals in Data Structures & Algorithms.
+- Experience with Python, Java, or C++.
+- Familiarity with REST APIs, SQL, and cloud platforms (AWS or GCP).
+- Exposure to machine learning or NLP is a plus.
+- 1+ years of relevant project or internship experience.

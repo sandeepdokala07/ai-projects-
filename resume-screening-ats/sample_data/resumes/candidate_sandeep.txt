@@ -1,0 +1,15 @@
+Dokala Sai Naga Sandeep
+
+Education: B.Tech, Computer Science & Engineering, SRM University AP, CGPA 7.88, 2022-2026.
+Relevant Coursework: Data Structures & Algorithms, Artificial Intelligence, NLP, Operating Systems,
+Distributed Systems, Database Management Systems.
+
+Experience: Software Developer Intern, Salesforce (Virtual), SmartBridge/AICTE, May 2025 - Jul 2025 (2 years experience overall including projects).
+Built a vehicle dealership CRM system on Salesforce with Apex triggers, record-triggered Flows, and
+multi-role access control.
+
+Projects: Built a Resume Screening System ATS using BERT and spaCy achieving 92% matching accuracy.
+Built a Distributed Key-Value Cache using Python, TCP sockets, and threading with LRU eviction.
+
+Skills: Python, Java, C++, JavaScript, SQL, REST APIs, Git, GitHub, AWS, GCP, Machine Learning, NLP,
+BERT, spaCy, Distributed Systems, Database Management Systems, Docker.
